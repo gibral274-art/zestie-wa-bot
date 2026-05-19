@@ -1,0 +1,48 @@
+2026/05/20-03:53:00.207 499c Reusing MANIFEST C:\Users\AXIOO PONGO\Desktop\zestie-wa-bot\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/05/20-03:53:00.208 499c Recovering log #467
+2026/05/20-03:53:00.220 499c Reusing old log C:\Users\AXIOO PONGO\Desktop\zestie-wa-bot\.wwebjs_auth\session\Default\IndexedDB\https_web.whatsapp.com_0.indexeddb.leveldb/000467.log 
+2026/05/20-03:56:10.177 30d0 Level-0 table #487: started
+2026/05/20-03:56:10.215 30d0 Level-0 table #487: 1756477 bytes OK
+2026/05/20-03:56:10.222 30d0 Delete type=0 #467
+2026/05/20-03:56:34.544 499c Compacting 1@0 + 0@1 files
+2026/05/20-03:56:34.583 499c Generated table #488@0: 12019 keys, 394084 bytes
+2026/05/20-03:56:34.600 499c Generated table #489@0: 3268 keys, 57692 bytes
+2026/05/20-03:56:34.600 499c Compacted 1@0 + 0@1 files => 451776 bytes
+2026/05/20-03:56:34.607 499c compacted to: files[ 0 2 14 0 0 0 0 ]
+2026/05/20-03:56:34.608 499c Delete type=2 #487
+2026/05/20-03:56:37.872 30d0 Compacting 1@1 + 4@2 files
+2026/05/20-03:56:37.949 30d0 Generated table #490@1: 101765 keys, 2252196 bytes
+2026/05/20-03:56:38.040 30d0 Generated table #491@1: 102164 keys, 2252437 bytes
+2026/05/20-03:56:38.105 30d0 Generated table #492@1: 49484 keys, 1242819 bytes
+2026/05/20-03:56:38.105 30d0 Compacted 1@1 + 4@2 files => 5747452 bytes
+2026/05/20-03:56:38.115 30d0 compacted to: files[ 0 1 13 0 0 0 0 ]
+2026/05/20-03:56:38.116 30d0 Delete type=2 #481
+2026/05/20-03:56:38.116 30d0 Delete type=2 #482
+2026/05/20-03:56:38.116 30d0 Delete type=2 #483
+2026/05/20-03:56:38.116 30d0 Delete type=2 #484
+2026/05/20-03:56:38.116 30d0 Delete type=2 #489
+2026/05/20-03:56:39.364 30d0 Compacting 1@1 + 10@2 files
+2026/05/20-03:56:39.465 30d0 Generated table #493@1: 52852 keys, 2229028 bytes
+2026/05/20-03:56:39.524 30d0 Generated table #494@1: 15006 keys, 2167047 bytes
+2026/05/20-03:56:39.573 30d0 Generated table #495@1: 2820 keys, 2151800 bytes
+2026/05/20-03:56:39.606 30d0 Generated table #496@1: 1960 keys, 2154358 bytes
+2026/05/20-03:56:39.658 30d0 Generated table #497@1: 1670 keys, 2144486 bytes
+2026/05/20-03:56:39.703 30d0 Generated table #498@1: 2191 keys, 2147347 bytes
+2026/05/20-03:56:39.786 30d0 Generated table #499@1: 20650 keys, 2185245 bytes
+2026/05/20-03:56:39.863 30d0 Generated table #500@1: 29404 keys, 2264205 bytes
+2026/05/20-03:56:39.912 30d0 Generated table #501@1: 19115 keys, 2171606 bytes
+2026/05/20-03:56:39.970 30d0 Generated table #502@1: 35777 keys, 2166014 bytes
+2026/05/20-03:56:39.999 30d0 Generated table #503@1: 14048 keys, 312986 bytes
+2026/05/20-03:56:39.999 30d0 Compacted 1@1 + 10@2 files => 22094122 bytes
+2026/05/20-03:56:40.012 30d0 compacted to: files[ 0 0 14 0 0 0 0 ]
+2026/05/20-03:56:40.013 30d0 Delete type=2 #471
+2026/05/20-03:56:40.013 30d0 Delete type=2 #472
+2026/05/20-03:56:40.013 30d0 Delete type=2 #473
+2026/05/20-03:56:40.013 30d0 Delete type=2 #474
+2026/05/20-03:56:40.013 30d0 Delete type=2 #475
+2026/05/20-03:56:40.014 30d0 Delete type=2 #476
+2026/05/20-03:56:40.014 30d0 Delete type=2 #477
+2026/05/20-03:56:40.014 30d0 Delete type=2 #478
+2026/05/20-03:56:40.014 30d0 Delete type=2 #479
+2026/05/20-03:56:40.014 30d0 Delete type=2 #480
+2026/05/20-03:56:40.014 30d0 Delete type=2 #488
